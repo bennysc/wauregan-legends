@@ -1,0 +1,23 @@
+save.json
+
+# Build artifacts
+build/
+*.love
+release/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+*.swp
+*.swo
+*~
+
+# Node (for love.js web build)
+node_modules/
+
+# Null file artifact
+nul

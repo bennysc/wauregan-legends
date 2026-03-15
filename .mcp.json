@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "claude-imagine": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "claude-imagine",
+        "--server"
+      ],
+      "env": {}
+    }
+  }
+}

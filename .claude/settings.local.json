@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(setx PATH \"%PATH%;C:\\\\Program Files\\\\LOVE\")",
+      "Bash(find:*)",
+      "WebSearch",
+      "WebFetch(domain:tradewinds.fandom.com)",
+      "WebFetch(domain:steamcommunity.com)",
+      "WebFetch(domain:tvtropes.org)",
+      "WebFetch(domain:allthetropes.org)",
+      "WebFetch(domain:www.cheatcodes.com)",
+      "WebFetch(domain:lgbtqgamearchive.com)",
+      "WebFetch(domain:www.pocketgamer.com)",
+      "WebFetch(domain:gamefaqs.gamespot.com)"
+    ]
+  }
+}
